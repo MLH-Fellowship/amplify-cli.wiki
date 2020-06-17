@@ -6,6 +6,7 @@ This page serves as a home for high-level descriptions and explanations for conc
     - [Resource](#resource)
     - [Provider](#provider)
     - [Plugin](#plugin)
+    - [Category](#category)
 - [Terminology](#terminology)
 
 # Concepts
@@ -46,6 +47,22 @@ The CLI ships with some "official" plugins which support all of the CLI's out-of
 ### Examples
 
 Take a look at the [docs on plugins](https://docs.amplify.aws/cli/usage/plugin) for a list of the "official" plugins.
+
+## Category
+
+A category describes a collection of resources offered either by one particular AWS service, or a few AWS services that work together. Categories line up with the types of things that Amplify can do for you and your application, like setting up persistent storage (the "storage" category), or making it easy to set up user authentication and authorization (the "auth" category).
+
+### Examples
+
+- analytics
+- api
+- auth
+- function
+- hosting
+- interactions
+- notifications
+- predictions
+- storage
 
 # Terminology
 
