@@ -39,7 +39,7 @@ CloudFormation is just another AWS service that can also be set up and interacte
 
 Plugins facilitate Amplify commands that you run in a shell. They are responsible for implementing or supporting functionality that Amplify expects any and every plugin to be able to perform.
 
-Plugins have to conform to particular protocols and interfaces. You can kind of think of plugins as the product of the CLI codebase conforming to a modular organizational scheme. A specific example is that each plugin module must have an `executeAmplifyCommand()` function which excepts a `Context` object as an argument.
+Plugins have to conform to particular protocols and interfaces. You can kind of think of plugins as the product of the CLI codebase conforming to a modular organizational scheme. A specific example is that each plugin module must have an `executeAmplifyCommand()` function which expects a `Context` object as an argument.
 
 The CLI ships with some "official" plugins which support all of the CLI's out-of-the-box functionality. Anyone can make their own plugins for the CLI if those plugins conform to all of those aforementioned protocols and interfaces.
 
