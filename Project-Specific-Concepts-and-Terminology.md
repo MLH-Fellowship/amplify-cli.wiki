@@ -71,7 +71,19 @@ Service that helps by doing the dirty work when it comes to setting up and manag
 
 This is done by creating "templates", which describe the AWS [Resources](#resource) (and their properties) that you want to manage (e.g. Amazon EC2 instances or Amazon RDS DB instances), and CloudFormation does the job of provisioning and configuring these resources automatically.
 
+AWS Cloudformation works with _templates_ and _stacks_ - you create [Templates](#templates) to describe your AWS resources and their properties and use [Stacks](#stacks) to provide the resources that are described inside of the template.
+
 The complete user guide can be found [here](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html).
+
+### Templates
+
+JSON or YAML formatted text files that AWS CloudFormation uses as a blueprint for building your specified AWS [Resources](#resource).
+
+You can specify multiple resources inside a single template file.
+
+### Stacks
+
+A single unit containing related resources specified on a templates file.
 
 # Terminology
 
