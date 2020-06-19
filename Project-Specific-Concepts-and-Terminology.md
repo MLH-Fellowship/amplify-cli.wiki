@@ -7,7 +7,8 @@ This page serves as a home for high-level descriptions and explanations for conc
     - [Provider](#provider)
     - [Plugin](#plugin)
     - [Category](#category)
-- [Terminology](#terminology)
+    - [AWS CloudFormation](#aws-cloudformation)
+- [Terminology](#terminology) 
 
 # Concepts
 
@@ -50,7 +51,7 @@ Take a look at the [docs on plugins](https://docs.amplify.aws/cli/usage/plugin) 
 
 ## Category
 
-A category describes a collection of resources offered either by one particular AWS service, or a few AWS services that work together. Categories line up with the types of things that Amplify can do for you and your application, like setting up persistent storage (the "storage" category), or making it easy to set up user authentication and authorization (the "auth" category).
+A category describes a collection of [Resources](#resource) offered either by one particular AWS service or a few AWS services that work together. Categories line up with the types of things that Amplify can do for you and your application, like setting up persistent storage (the "storage" category) or making it easy to set up user authentication and authorization (the "auth" category).
 
 ### Examples
 
@@ -63,6 +64,14 @@ A category describes a collection of resources offered either by one particular 
 - notifications
 - predictions
 - storage
+
+## AWS CloudFormation
+
+Service that helps by doing the dirty work when it comes to setting up and managing multiple Amazon Web Services. 
+
+This is done by creating "templates", which describe the AWS [Resources](#resource) (and their properties) that you want to manage (e.g. Amazon EC2 instances or Amazon RDS DB instances), and CloudFormation does the job of provisioning and configuring these resources automatically.
+
+The complete user guide can be found [here](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html).
 
 # Terminology
 
